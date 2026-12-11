@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>人材紹介事業部 リンク集</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap">
+<style>
+html{-webkit-text-size-adjust:100%}
+body{margin:0}
+/* Layout: one narrow column — search on top, "よく使う" strip, then grouped link lists like a binder index */
+:root{
+  --bg:#f3f5f4; --panel:#ffffff; --fg:#1d2422; --muted:#5f6b67; --line:#dde3e0;
+  --accent:#0f7a5c; --accent-soft:#e2f2ec; --tab:#1d2422;
+  --font-body:"Noto Sans JP",system-ui,sans-serif; --font-head:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141917; --panel:#1c2320; --fg:#e7ecea; --muted:#9aa7a2; --line:#2c3632;
+  --accent:#4fc9a2; --accent-soft:#1f3a31; --tab:#e7ecea; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141917; --panel:#1c2320; --fg:#e7ecea; --muted:#9aa7a2; --line:#2c3632;
+  --accent:#4fc9a2; --accent-soft:#1f3a31; --tab:#e7ecea; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:15px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+.wrap{max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+header{display:flex;flex-direction:column;gap:6px}
+.eyebrow{font-size:12px;letter-spacing:.12em;color:var(--accent);font-weight:700}
+h1{font-family:var(--font-head);font-weight:900;font-size:clamp(26px,5vw,34px);margin:0;line-height:1.25;text-wrap:balance}
+.sub{color:var(--muted);margin:0;font-size:14px}
+.search{position:relative}
+.search input{width:100%;font:inherit;font-size:16px;padding:13px 16px 13px 44px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel);color:var(--fg)}
+.search input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.search svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--muted);fill:none}
+.count{font-size:12px;color:var(--muted);margin-top:6px}
+.fav{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.fav a{display:flex;flex-direction:column;gap:2px;padding:14px 16px;background:var(--accent);color:var(--bg);border-radius:10px;text-decoration:none;font-weight:700;min-width:0}
+.fav a small{font-weight:400;opacity:.85;font-size:12px}
+.fav a:hover,.fav a:focus-visible{filter:brightness(1.08);outline:none}
+section{display:flex;flex-direction:column;gap:10px}
+h2{font-family:var(--font-head);font-weight:700;font-size:17px;margin:0;display:flex;align-items:baseline;gap:10px}
+h2 .n{font-family:var(--font-body);font-size:12px;color:var(--muted);font-weight:400}
+ul{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+li+li{border-top:1px solid var(--line)}
+li a{display:flex;align-items:center;gap:12px;padding:11px 16px;color:var(--fg);text-decoration:none;min-width:0}
+li a:hover,li a:focus-visible{background:var(--accent-soft);outline:none}
+li .t{flex:1;min-width:0;overflow-wrap:anywhere}
+li .note{font-size:12px;color:var(--muted);white-space:nowrap}
+li .arrow{color:var(--accent);font-weight:700;flex:none}
+.tpl{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.tpl-head{display:flex;align-items:center;gap:10px;padding:10px 12px 10px 16px;cursor:pointer;font-weight:500;list-style:none}
+.tpl-head::-webkit-details-marker{display:none}
+.tpl-head .t{flex:1;min-width:0;display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}
+.tpl-head .t::before{content:"▸";color:var(--muted);transition:transform .15s;flex:none}
+details[open]>.tpl-head .t::before{transform:rotate(90deg)}
+.tpl-head:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.copy{font:inherit;font-size:13px;font-weight:700;padding:7px 14px;border-radius:8px;border:1.5px solid var(--accent);background:var(--panel);color:var(--accent);cursor:pointer;flex:none}
+.copy:hover,.copy:focus-visible{background:var(--accent-soft);outline:none}
+.copy.view{border-color:var(--line);color:var(--fg)}
+.copy.view:hover,.copy.view:focus-visible{border-color:var(--accent);background:var(--accent-soft)}
+.copy.done{background:var(--accent);color:var(--bg)}
+.tpl pre{margin:0;padding:14px 16px;border-top:1px solid var(--line);white-space:pre-wrap;overflow-wrap:anywhere;font-family:var(--font-body);font-size:14px;line-height:1.8;background:var(--bg);color:var(--fg)}
+.tpls{display:flex;flex-direction:column;gap:8px}
+@media (prefers-reduced-motion:reduce){.tpl-head .t::before{transition:none}}
+.empty{color:var(--muted);text-align:center;padding:24px 0}
+@media (max-width:480px){li .note{display:none}}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">ONELINK 人材紹介事業部</div>
+    <h1>人材紹介事業部 リンク集</h1>
+    <p class="sub">よく使うスプレッドシート・ツール・文章フォーマットをまとめました。リンクは新しいタブで開き、文章は「コピー」でそのまま貼り付けられます。</p>
+  </header>
+
+  <div>
+    <div class="search">
+      <svg viewBox="0 0 24 24" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="名前や文章の中身で検索（例：案件、お断り）" autocomplete="off">
+    </div>
+    <div class="count" id="count"></div>
+  </div>
+
+
+  <div id="groups" style="display:flex;flex-direction:column;gap:28px"></div>
+  <div class="empty" id="empty" hidden>該当するものがありません。別の言葉で検索してください。</div>
+</div>
+
+<script>
+const T=[
+ ["紹介不可対象外向けお断りSMSフォーマット",`お世話になっております。
+
+先日ご連絡差し上げました〇〇でございます。
+この度ご応募いただきました求人につきまして、先ほど企業様より、他の候補者様で採用が充足となったとのご連絡をいただきました。
+
+せっかくご応募いただいたにもかかわらず、ご期待に沿えない結果となってしまい、大変申し訳ございません。
+
+またご紹介可能な求人がございましたら、改めてご連絡させていただきますので、今後とも何卒よろしくお願いいたします。`],
+ ["履歴書が無い場合に送ってもらう内容",`お疲れ様です。
+履歴書作成のため、下記内容を【コピーして入力】のうえ、ご返信をお願いいたします😊
+
+ーーーーーーーーーー
+【基本情報】
+氏名：
+ふりがな：
+生年月日：（西暦）
+年齢：
+住所：
+電話番号：
+メールアドレス：
+
+【学歴】（学校名／入学年月日／卒業年月日）
+（例：〇〇高校 普通科 2018年4月入学／2021年3月卒業）
+①
+②
+③
+
+【職歴】（会社名／入社年月日／退社年月日）
+（例：株式会社〇〇〇／ 2018年4月入社／2021年3月退社）
+①
+②
+③
+
+【資格・免許】取得した年月日
+(運転免許の場合AT限定かどうかも)
+①
+②`],
+ ["職務経歴書が無い場合に送ってもらう内容",`お疲れ様です。
+職務経歴書作成のため、下記内容を【コピーして入力】のうえ、ご返信をお願いいたします😊
+
+ーーーーーーーーーー
+
+【職歴】（会社名／入社年月日／退社年月日）
+（例：株式会社〇〇〇／ 2018年4月入社／2021年3月退社）
+①
+→業務内容を簡単に:
+②
+→業務内容を簡単に:
+③
+→業務内容を簡単に:`],
+ ["面接対策（求職者への送信用）",`★超基本！！面接時の注意点★
+◉Web面談は、面談時間の10分前には入室してください。1分の遅刻も絶対にNGです！      
+◉面談場所は自宅で人がいない静かな環境て受けましょう！        　　　　　　　　　　　　　　　　　　　　　　　　　　　　　
+◉Web面談は部屋の背景が映ってしまうので、できる限り白い壁or何もない壁を背景に受けてください！         
+→オンライン面談なので携帯を手に持ち面談はしない。
+何かに立てかけるなどして画面がぶれることのないようにしましょう。         
+◉受け答えは「はい、大丈夫です、問題ないです」とハキハキと自信をもって答える。         
+→「自信がない」というネガティブな回答、「やってみないとわからない」という中途半端な回答は絶対NG。         
+◉質問に対する答えは基本は余計なことを言わない、質問に対する答えだけをする（話が長区なってしまう人、質問に対する答えが返せていないなど感じることがある場合は注意が必要です）   
+ ◉服装         
+ラフな服装はNG（スウェット、ジャージはNG）寝ぐせがひどい・明らかに寝起きの声などはNG（午前中のケース）         
+男性はスーツ（スーツがない場合、白シャツ）　女性はビジネスライク。オンラインだがオフラインで企業に面談に向かう服装で挑みましょう。         
+髪色明るい場合は黒色にしましょう。         
+髭は剃り、ピアスは外しましょう。
+◉身体面、精神面         
+→過去にケガをしたことがないか確認されます（腰を痛めたことがある、ぎっくり腰の経験があるなどが出てくるとほぼ100％落ちます）         
+→精神疾患や睡眠導入剤など以外にも、精神的に落ち込んだ経験がないかを確認される         
+→精神疾患、腰痛はNGワードです🙅         
+→過去に病んだことがある、仕事で体を痛めた事があるなどの発言はNG  🙅       
+→過去に落ち込んだりしたことありますか？と聞かれたりする場合あり。
+（ありますの時点で不採用の場合かなり高いです）         
+                  
+◉他社受けはありませんということを伝えないと採用担当から現地担当に紹介を出してもらえず、話が進まないので絶対ないと伝えるべき！！               
+◉血圧高いかの確認         
+→下げる薬を持っているか確認、ないのであれば必須なのですぐ病院で処方してもらう事。         
+         
+◉志望動機を聞かれる。         
+→こちらは別日に簡易的なものをお伝えしますが、念のためご自身でも考えてみてください！
+カンペを見るなどはダメです。ご自身の言葉で面接時に話せる内容、レベルにしてください！
+ポイントはポジティブな要素をいれてみましょう！        
+         
+◉過去職の退職理由を聞かれる。         
+→過去働いたことのある全ての会社の退職理由を1つずつ振り返ってみてください。
+面談では全ての退職理由を聞かれます。        
+→人間関係で辞めた、体を壊した、労災で辞めたなどはできる限りNGワードです🙅         
+志望動機と同じくポジティブな内容で面談時に答えましょう！
+なんて答えるかの難しい場合は一緒に考えますのでご安心ください！😊
+                   
+（NGな退職理由）🙅🙅🙅🙅🙅
+・人間関係が悪くてやめた
+・職場の人、派遣会社の人と喧嘩して辞めた
+・矛盾がある（体力的にきつくて辞めたのに、体力を使う職場を希望している）
+・部署の移動があって仕事が変わったから（どこの職場でも起き得る）
+前職を悪く言わないことは大事！！
+
+（OKな退職理由）🙆🙆🙆🙆🙆
+・期間が決まっていて、満了して辞めた
+・家庭の事情でやむを得ず辞めた（引っ越しなどで辞めたくなかったが仕方ない）
+・前職で○○が合わずに辞めて反省している、だから今回は○○を選び長期的に頑張りたい
+・別職種からの転職で仕事が合わなかった
+・派遣先の減産で人員整理で更新はしないと言われた（1~2回だと問題ないが、毎回だと疑われる）         
+→空白期間は理由があればOK（親の介護、スキマバイト等は🙆、ニート🙅）`],
+];
+const G=[
+ {name:"案件",items:[
+  ["案件シート","https://docs.google.com/spreadsheets/d/1w-yek4dLo5lReEI0hzgaRi5Q0b-PVituwaivXZXeixY/edit?gid=969564062#gid=969564062",""],
+  ["株式会社エッジリード【案件表 製造】","https://docs.google.com/spreadsheets/d/1jkQJgyqjZn2NnqOgiR3MlHOWf2J0_z53SSXz02klxvs/edit?gid=561547742#gid=561547742",""],
+  ["株式会社エッジリード【案件表 施工管理･ｴﾝｼﾞﾆｱ･事務】","https://docs.google.com/spreadsheets/d/1bMh-UtpJFi6_ndo1ieOfdTja62BuUMTgQzz8qZmsfDo/edit?gid=1442279628#gid=1442279628",""],
+  ["工場検索くん","https://edgelead.factory-search-kun.app/search","ツール"],
+  ["株式会社エッジリード【案件表】マップ","https://www.google.com/maps/d/u/0/viewer?mid=1HtuU3yILs9bN5-E1_pGZ0KBulUkx72U&ll=37.008599177066%2C135.74102309387115&z=5","地図"],
+ ]},
+ {name:"派遣会社・推薦",items:[
+  ["株式会社エッジリード【各派遣会社／詳細】","https://docs.google.com/spreadsheets/d/1fw1YGYvibyaNFGMDykWH--nXFX2ZR8XkA-yKLmhhQRQ/edit?gid=0#gid=0",""],
+  ["株式会社エッジリード【各派遣会社／推薦状記入方法】","https://docs.google.com/spreadsheets/d/1DPfdSQzwlK2S5xCR5BMsgcJbjpb7SFqGO6urIKstLEc/edit?gid=1429621098#gid=1429621098",""],
+  ["株式会社エッジリード【各社質問・不採用情報】","https://docs.google.com/spreadsheets/d/1ouk5w7DMjL_J-4PUHrIhyzdgjpXl0AvQZ9TMbUokFzw/edit?gid=953369873#gid=953369873",""],
+  ["【推薦後フローチャート】EL","https://docs.google.com/spreadsheets/d/1RjpDPTWTrRFYcXkNvXM7s8T8sw8vGzLvmn79afL8j5A/edit?gid=2109767685#gid=2109767685",""],
+  ["エッジリード文面生成ツール","https://el-shiraishi.github.io/edgelead-tools/","ツール"],
+  ["履歴書・職務経歴書 作成ツール","https://yoshimuraonelink-maker.github.io/resume-tool/","ツール"],
+ ]},
+ {name:"トーク・ヒアリング",items:[
+  ["OLトークスクリプト／ヒアリングシート／差しトーク","https://docs.google.com/spreadsheets/d/1aGtlsNpunaUnN_MWyX_bcDwLsvCfRyQfxE8wEkUPn_E/edit?gid=1197933467#gid=1197933467",""],
+ ]},
+ {name:"各派遣会社のサイト",desc:"求人の内容などを詳しく調べたいときに使います。",items:[
+  ["日研 お仕事サイト","https://1145.jp/","日研"],
+  ["ブレクサ お仕事サイト","https://job-con.jp/search","ブレクサ"],
+  ["ワールドインテック お仕事サイト","https://koujoukyujin.world/","ワールドインテック"],
+ ]},
+ {name:"管理・その他",items:[
+  ["OL事務所入社日決定一覧","https://docs.google.com/spreadsheets/d/1YW_aBuZjS79AafciRSP4bf8WoozqUCBZ82hd7NRuJMY/edit?gid=0#gid=0",""],
+  ["テクノサービス紹介先情報収集シート","https://docs.google.com/spreadsheets/d/1ZM4bDhqhfbwlfTOfq_gZ8nD4Z9WJgsTJcAu3lrNLxfw/edit?usp=sharing",""],
+  ["日払い・単発バイトサービス一覧","https://docs.google.com/document/d/1z4EdZl2UkdQsCVnZpCoFRdWsUatjG2eT5TcCzFj32LA/edit?tab=t.0","ドキュメント"],
+ ]},
+];
+const FAV=["案件シート","OLトークスクリプト／ヒアリングシート／差しトーク","株式会社エッジリード【案件表】マップ","エッジリード文面生成ツール"];
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const all=G.flatMap(g=>g.items.map(i=>({t:i[0],u:i[1],note:i[2],g:g.name})));
+function render(q){
+  q=(q||"").trim().toLowerCase();
+  let shown=0;
+  const html=G.map(g=>{
+    const it=g.items.filter(i=>!q||(i[0]+" "+i[2]+" "+g.name+" "+(g.desc||"")).toLowerCase().includes(q));
+    shown+=it.length;
+    if(!it.length)return "";
+    return `<section><h2>${esc(g.name)}<span class="n">${it.length}件</span></h2>${g.desc?`<p class="sub">${esc(g.desc)}</p>`:""}<ul>${it.map(i=>`<li><a href="${esc(i[1])}" target="_blank" rel="noopener"><span class="t">${esc(i[0])}</span>${i[2]?`<span class="note">${esc(i[2])}</span>`:""}<span class="arrow" aria-hidden="true">↗</span></a></li>`).join("")}</ul></section>`;
+  }).join("");
+  const tp=T.map((t,k)=>[t,k]).filter(([t])=>!q||(t[0]+" "+t[1]+" 文章フォーマット").toLowerCase().includes(q));
+  shown+=tp.length;
+  const thtml=tp.length?`<section><h2>文章フォーマット<span class="n">${tp.length}件</span></h2><div class="tpls">${tp.map(([t,k])=>`<details class="tpl"${q?" open":""}><summary class="tpl-head"><span class="t">${esc(t[0])}</span><button type="button" class="copy view" aria-expanded="${q?"true":"false"}">${q?"閉じる":"中身を見る"}</button><button type="button" class="copy" data-k="${k}">コピー</button></summary><pre>${esc(t[1])}</pre></details>`).join("")}</div></section>`:"";
+  document.getElementById("groups").innerHTML=html+thtml;
+  document.getElementById("empty").hidden=shown>0;
+  document.getElementById("count").textContent=q?`${shown}件 見つかりました`:`リンク${all.length}件・文章${T.length}件`;
+}
+document.getElementById("groups").addEventListener("click",async e=>{
+  const v=e.target.closest(".view");
+  if(v){e.preventDefault();const d=v.closest("details");d.open=!d.open;return}
+  const b=e.target.closest(".copy"); if(!b)return;
+  e.preventDefault();
+  const d=b.closest("details"), text=T[+b.dataset.k][1];
+  let ok=false;
+  try{await navigator.clipboard.writeText(text);ok=true}catch(err){}
+  if(ok){b.textContent="コピーしました";b.classList.add("done")}
+  else{
+    d.open=true;
+    const r=document.createRange(); r.selectNodeContents(d.querySelector("pre"));
+    const s=getSelection(); s.removeAllRanges(); s.addRange(r);
+    b.textContent="選択済み：⌘Cでコピー";
+  }
+  setTimeout(()=>{b.textContent="コピー";b.classList.remove("done")},2000);
+});
+document.getElementById("groups").addEventListener("toggle",e=>{
+  const d=e.target; if(!d.matches||!d.matches("details.tpl"))return;
+  const v=d.querySelector(".view"); if(!v)return;
+  v.textContent=d.open?"閉じる":"中身を見る"; v.setAttribute("aria-expanded",d.open);
+},true);
+document.getElementById("q").addEventListener("input",e=>render(e.target.value));
+render("");
+</script>
+
+</body>
+</html>
